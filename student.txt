@@ -3,3 +3,4 @@ dept:cse
 year:secomd:
 sub:git
 purpose track changes
+add the laboratory status
