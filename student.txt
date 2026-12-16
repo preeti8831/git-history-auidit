@@ -2,6 +2,6 @@ student:usn
 dept:cse
 year:secomd:
 sub:git
-purpose track changes
+purpose track changes and audit record changs
 add the laboratory status
 add repository history audit
