@@ -1,0 +1,19 @@
+commit eca72ef9f99979d75ec20e5c81db13acdb90d4f1
+Author: preeti <vpree2007@gmail.com>
+Date:   Wed Dec 16 21:59:53 2026 +0530
+
+    add repository audit status and file verification
+
+diff --git a/student.txt b/student.txt
+index 8d5fa46..45438c2 100644
+--- a/student.txt
++++ b/student.txt
+@@ -2,6 +2,6 @@ student:usn
+ dept:cse
+ year:secomd:
+ sub:git
+-purpose track changes
++purpose track changes and audit record changs
+ add the laboratory status
+ add repository history audit
+\ No newline at end of file
